@@ -1,0 +1,53 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  color: aliceblue;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: black;
+}
+h1 {
+  background-color: grey;
+  text-align: center;
+  border-radius: 30px;
+  border: 2px solid blue;
+  margin: 10px;
+  font-size: 50px;
+}
+.subtitle {
+  border-left: 5px solid red;
+  background-color: grey;
+  border-radius: 20px;
+  height: 30 px;
+}
+.song {
+  color: yellow;
+  font-size: 25px;
+  margin: 10px;
+  height: 20px;
+}
+audio {
+  width: 100%;
+  box-shadow: 10px -7px 10px aqua;
+}
+.player {
+  background-color: grey;
+  height: 30px;
+  margin: 10px;
+  margin-bottom: 20px;
+}
+del {
+  background-color: red;
+}
+video {
+  box-shadow: 10px -10px 10px aqua;
+  margin: 10px;
+}
+img {
+  box-shadow: 10px -10px 10px aqua;
+  margin-left: 20px;
+}
+p {
+  margin: 20px;
+}
